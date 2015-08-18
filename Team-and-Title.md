@@ -54,6 +54,3 @@ You keep up this turn phase until either the player’s or opponent’s 5 ships 
 * Text box
 * Enter button image
 * Title screen image
-
-
-I only included this section to test how images like this: ![An image of a test](http://terroirsecurity.com/wp-content/uploads/2012/01/Please-Stand-Bydfsdf1.jpg) work
