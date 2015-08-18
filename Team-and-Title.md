@@ -1,3 +1,5 @@
+# Game Design Document: Battleships
+
 Welcome to the week3 wiki!
 
 ## Team and Title Details
