@@ -19,17 +19,20 @@ Our variation of Battleships is a browser based, casual puzzle/strategy game. Al
 
 **Assets**
 
-•	Battleship selection menu image
-•	Battleship grid or board image
-•	5 length battleship (aircraft carrier)
-•	4 length battleship (naval warship)
-•	3 length battleship (medium naval warship)
-•	3 length battleship (medium naval warship)
-•	2 length battleship (small naval warship)
-•	Captain image
-•	Captain vocals
-•	Explosion animation
-•	Splash animation
-•	Explosion sound effect
-•	Splash sound effect
+* Battleship selection menu image
+* Battleship grid or board image
+* 5 length battleship (aircraft carrier)
+* 4 length battleship (naval warship)
+* 3 length battleship (medium naval warship)
+* 3 length battleship (medium naval warship)
+* 2 length battleship (small naval warship)
+* Captain image
+* Captain vocals
+* Explosion animation
+* Splash animation
+* Explosion sound effect
+* Splash sound effect
+* Text box
+* Enter button image
+* Title screen image
 
