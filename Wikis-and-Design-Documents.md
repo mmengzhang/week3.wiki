@@ -10,8 +10,7 @@ Meng Zhang (2067692)
 
 ## Overview of the gameplay
 
-A very short description of the story, target platform, visual style and audio style
-Our variation of Battleships is a browser based, casual puzzle/strategy game. Although the selected version of Battleships is limited to the web browser, there is potential for expansions to other platforms as it is a fairly simple game to control and requires small amounts of user input. Its visual style is simplistic and somewhat retro, and it follows the common theme of navy battleships. The audio has no particular style or theme, with only explosions and water splashes being in the game.
+Although the selected version of Battleships is limited to the web browser, there is potential for expansions to other platforms as it is a fairly simple game to control and requires small amounts of user input. Its visual style is simplistic and somewhat retro, and it follows the common theme of navy battleships. The audio has no particular style or theme, with only explosions and water splashes being in the game.
 
 ## Game screens and flow
 Basic screens
