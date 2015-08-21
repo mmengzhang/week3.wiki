@@ -12,7 +12,7 @@ Meng Zhang (2067692)
 
 Although the selected version of Battleships is limited to the web browser, there is potential for expansions to other platforms as it is a fairly simple game to control and requires small amounts of user input. Its visual style is simplistic and somewhat retro, and it follows the common theme of navy battleships. The audio has no particular style or theme, with only explosions and water splashes being in the game.
 
-## Game screens and flow
+## Game screens , flow and user interface
 Basic screens
 ![](http://i.imgur.com/COEjHai.png)
 When the game start both of the players have 5 different ships, and player will place the ship in random location in the chessboard. All those different ships have 4 different lengths. Aircraft carrier for 5 cells length, battle ship is 4 cells, frigate and submarine take 3 cells and minesweeper is 2 cells.
@@ -33,8 +33,6 @@ When the ship been damage your chessboard appeal orange cell on your ship and al
 Score
 ![](http://i.imgur.com/OPXAoEl.png)
 Score show in the end of the game
-
-## User interface
 
 ## Gameplay
 
